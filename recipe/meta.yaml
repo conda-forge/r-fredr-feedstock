@@ -3,7 +3,7 @@
 
 package:
   name: r-fredr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 574654038eb353353a8c88d88f2a48ea7b588625a512c4201a37b8dc00c4e300
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
